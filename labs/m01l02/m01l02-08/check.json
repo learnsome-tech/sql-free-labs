@@ -1,0 +1,21 @@
+{
+  "lab": "m01l02-08",
+  "lesson": "m01l02",
+  "title": "Dates are text, and that is fine if you sort them",
+  "mode": "run",
+  "runner": "sqlite",
+  "command": "",
+  "main": "shell-dates-are-text-and-that-is-fine-if-you-sort-.sql",
+  "files": [
+    "shell-dates-are-text-and-that-is-fine-if-you-sort-.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": null,
+  "grading": null,
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": "there is no recorded output to compare with."
+}

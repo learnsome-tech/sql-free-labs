@@ -1,0 +1,8 @@
+name          city
+------------  ---------
+Ada Okafor    Lagos
+Bruno Silva   Lisbon
+Chen Wei      Singapore
+Dita Kovac    Zagreb
+Eli Hassan    Cairo
+Nadia Rahman  Dhaka

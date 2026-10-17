@@ -1,0 +1,21 @@
+{
+  "lab": "m01l03-04",
+  "lesson": "m01l03",
+  "title": "Projection: ask for the two columns you need",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "two_columns.sql",
+  "files": [
+    "shop.sql",
+    "two_columns.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

@@ -1,0 +1,21 @@
+{
+  "lab": "m01l03-06",
+  "lesson": "m01l03",
+  "title": "Computing a column the table does not have",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "stock_value.sql",
+  "files": [
+    "shop.sql",
+    "stock_value.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

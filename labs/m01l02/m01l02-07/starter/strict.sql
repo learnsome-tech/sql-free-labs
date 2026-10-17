@@ -1,0 +1,3 @@
+CREATE TABLE tight (n INTEGER) STRICT;
+INSERT INTO tight VALUES (42);
+INSERT INTO tight VALUES ('banana');

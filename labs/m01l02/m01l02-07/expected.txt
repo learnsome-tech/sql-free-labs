@@ -1,0 +1,1 @@
+Runtime error near line 3: cannot store TEXT value in INTEGER column tight.n (19)

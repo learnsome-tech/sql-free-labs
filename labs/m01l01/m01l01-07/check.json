@@ -1,0 +1,21 @@
+{
+  "lab": "m01l01-07",
+  "lesson": "m01l01",
+  "title": "The database refuses a pointer that dangles",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "dangling.sql",
+  "files": [
+    "dangling.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

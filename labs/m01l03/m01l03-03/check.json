@@ -1,0 +1,21 @@
+{
+  "lab": "m01l03-03",
+  "lesson": "m01l03",
+  "title": "Select star, and what it really means",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "everything.sql",
+  "files": [
+    "everything.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

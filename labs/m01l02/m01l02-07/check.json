@@ -1,0 +1,21 @@
+{
+  "lab": "m01l02-07",
+  "lesson": "m01l02",
+  "title": "A strict table refuses it",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "strict.sql",
+  "files": [
+    "shop.sql",
+    "strict.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

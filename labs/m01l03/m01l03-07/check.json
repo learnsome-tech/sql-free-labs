@@ -1,0 +1,21 @@
+{
+  "lab": "m01l03-07",
+  "lesson": "m01l03",
+  "title": "Distinct: the same value only once",
+  "mode": "run",
+  "runner": "sqlite",
+  "command": "",
+  "main": "shell-distinct-the-same-value-only-once.sql",
+  "files": [
+    "shell-distinct-the-same-value-only-once.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": null,
+  "grading": null,
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": "there is no recorded output to compare with."
+}

@@ -1,0 +1,8 @@
+id  name          city       country  joined
+--  ------------  ---------  -------  ----------
+1   Ada Okafor    Lagos      NG       2023-01-14
+2   Bruno Silva   Lisbon     PT       2023-03-02
+3   Chen Wei      Singapore  SG       2023-06-19
+4   Dita Kovac    Zagreb     HR       2024-02-08
+5   Eli Hassan    Cairo      EG       2024-05-30
+6   Nadia Rahman  Dhaka      BD       2024-11-11

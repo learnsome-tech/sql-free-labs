@@ -1,0 +1,7 @@
+name             stock  stock_value_cents
+---------------  -----  -----------------
+Monitor 24 inch  9      170100
+USB C Cable      130    156000
+Silent Mouse     42     144900
+Monitor 27 inch  5      139500
+HDMI Cable       88     132000

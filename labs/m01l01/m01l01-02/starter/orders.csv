@@ -1,0 +1,7 @@
+order_id,date,customer,city,country,product,qty,price
+1001,2024-03-01,Ada Okafor,Lagos,NG,Tenkey Keyboard,1,8900
+1001,2024-03-01,Ada Okafor,Lagos,NG,Silent Mouse,2,3450
+1002,2024-03-17,Ada Okafor,Lagos,NG,USB C Cable,3,1200
+1003,2024-04-05,Bruno Silva,Lisbon,PT,Split Keyboard,1,21500
+1004,2024-04-21,Chen Wei,Singapore,SG,Monitor 24 inch,1,18900
+1004,2024-04-21,Chen Wei,Singapor,SG,HDMI Cable,1,1500

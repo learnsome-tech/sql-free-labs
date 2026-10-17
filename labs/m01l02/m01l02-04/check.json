@@ -1,0 +1,21 @@
+{
+  "lab": "m01l02-04",
+  "lesson": "m01l02",
+  "title": "Why money is never a floating point number",
+  "mode": "graded",
+  "runner": "sqlite",
+  "command": "",
+  "main": "money.sql",
+  "files": [
+    "money.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": "expected.txt",
+  "grading": "sql",
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": null
+}

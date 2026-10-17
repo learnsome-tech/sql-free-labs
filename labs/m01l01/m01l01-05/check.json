@@ -1,0 +1,21 @@
+{
+  "lab": "m01l01-05",
+  "lesson": "m01l01",
+  "title": "Asking the database how much it holds",
+  "mode": "run",
+  "runner": "sqlite",
+  "command": "",
+  "main": "shell-asking-the-database-how-much-it-holds.sql",
+  "files": [
+    "shell-asking-the-database-how-much-it-holds.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": null,
+  "grading": null,
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": "there is no recorded output to compare with."
+}

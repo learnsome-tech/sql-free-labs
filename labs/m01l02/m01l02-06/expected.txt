@@ -1,0 +1,4 @@
+n       typeof(n)
+------  ---------
+42      integer
+banana  text

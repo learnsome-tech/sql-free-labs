@@ -1,0 +1,6 @@
+sum  looks_equal
+---  -----------
+0.3  0
+total_cents  display
+-----------  -------
+2825         28.25

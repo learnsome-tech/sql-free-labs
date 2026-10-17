@@ -1,0 +1,21 @@
+{
+  "lab": "m01l02-03",
+  "lesson": "m01l02",
+  "title": "Asking a value what type it actually is",
+  "mode": "run",
+  "runner": "sqlite",
+  "command": "",
+  "main": "shell-asking-a-value-what-type-it-actually-is.sql",
+  "files": [
+    "shell-asking-a-value-what-type-it-actually-is.sql",
+    "shop.sql"
+  ],
+  "stdin": null,
+  "expected": null,
+  "grading": null,
+  "requires": [
+    "bash",
+    "sqlite3"
+  ],
+  "note": "there is no recorded output to compare with."
+}
